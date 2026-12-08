@@ -2,7 +2,7 @@
 
 This benchmark evaluates how access to an AutomationML knowledge graph affects target discovery and change impact analysis across 48 engineering change scenarios.
 
-[Open the interactive dashboard](https://darvishiyan.github.io/llm4cia-benchmark/) · [Download the PDF report](LLM4CIA-benchmark.pdf)
+[Open the interactive dashboard](https://hrahvanouee.github.io/LLM4CIA/)
 
 ## Experimental design
 
@@ -26,4 +26,4 @@ Endpoint F1 compares predicted target–asset–distance results with verified A
 
 The results describe a topology screen on one engineering model. Assessing downstream engineering consequences requires independent expert annotations.
 
-The 36-run pilot uses six synthetic scenarios and is reported separately. [View the synthetic pilot](https://darvishiyan.github.io/llm4cia-benchmark/?study=pilot)
+The 36-run pilot uses six synthetic scenarios and is reported separately in the dashboard.
